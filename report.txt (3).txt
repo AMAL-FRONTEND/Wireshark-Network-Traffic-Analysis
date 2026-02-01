@@ -1,0 +1,22 @@
+Project: Network Traffic Analysis using Wireshark
+
+Description:
+This project demonstrates basic network traffic capture
+and analysis using Wireshark in a controlled lab environment.
+
+Tool Used:
+- Wireshark
+- Kali Linux
+
+Traffic Analyzed:
+- HTTP
+- DNS
+- ICMP
+
+Observations:
+Wireshark captures packet-level data including source,
+destination, and protocol details.
+
+Conclusion:
+Network traffic analysis helps understand how data flows
+and highlights the importance of encrypted communication.
