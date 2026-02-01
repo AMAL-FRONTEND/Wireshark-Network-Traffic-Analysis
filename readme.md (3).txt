@@ -60,15 +60,11 @@ The following types of traffic were captured and analyzed:
 
 ---
 
-## Project Artifacts
 
-* 📸 Screenshots of packet capture and filtered traffic
-* 📄 Project report (TXT/PDF)
-* 🎥 Demo video (LinkedIn link below)
 
 **Demo Video:**
 
-* LinkedIn: *PASTE YOUR VIDEO LINK HERE*
+* LinkedIn: https://www.linkedin.com/posts/amal-n-k-032255364_cybersecurity-wireshark-networksecurity-activity-7423688563374088193-EIEt?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFpzDuYBobGpFzcFAwUt0hxKGZ3Bx7RDj08
 
 ---
 
@@ -81,3 +77,4 @@ This project provided foundational knowledge of how network traffic can be captu
 ## Disclaimer
 
 This project is intended strictly for **educational pur
+
